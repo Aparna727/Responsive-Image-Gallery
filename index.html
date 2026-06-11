@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Responsive Image Gallery</h1>
+
+    <div class="buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="city">City</button>
+        <button class="filter-btn" data-filter="animal">Animals</button>
+    </div>
+
+    <div class="gallery">
+
+        <div class="image nature">
+            <img src="images/nature1.jpg" alt="Nature">
+        </div>
+
+        <div class="image nature">
+            <img src="images/nature2.jpg" alt="Nature">
+        </div>
+
+        <div class="image city">
+            <img src="images/city1.jpg" alt="City">
+        </div>
+
+        <div class="image city">
+            <img src="images/city2.jpg" alt="City">
+        </div>
+
+        <div class="image animal">
+            <img src="images/animal1.jpg" alt="Animal">
+        </div>
+
+        <div class="image animal">
+            <img src="images/animal2.jpg" alt="Animal">
+        </div>
+
+    </div>
+
+    <div id="popup">
+        <span id="close">&times;</span>
+        <img id="popup-img" src="" alt="">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
